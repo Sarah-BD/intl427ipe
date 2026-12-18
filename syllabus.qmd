@@ -1,0 +1,180 @@
+---
+title: "Syllabus"
+subtitle: "INTL-I 427/503: International Political Economy · Spring 2027"
+toc: true
+---
+
+[{{< fa file-pdf >}} Download the full syllabus (PDF)](files/INTL-I427-503_Spring2027_Syllabus.pdf){.btn .btn-outline-primary .btn-sm role="button"} &nbsp; Meeting times, office hours, and contact information are on the [course home page](index.qmd).
+
+*This syllabus is a living document. The schedule and assigned readings are subject to change; the most current version always lives on this site.*
+
+---
+
+## Course description
+
+International political economy (IPE) asks why governments choose the trade, investment, monetary, and financial policies they do, who wins and loses from those choices, and how the structure of the world economy shapes what governments can choose in the first place. The field was founded in the 1970s, when the oil shocks and the collapse of the Bretton Woods system generated questions about the future of economic relations. It has since split into two broad ways of explaining outcomes: open economy politics sees outcomes as resting on microfoundations: the interests of voters, firms, and sectors and the domestic institutions that aggregate those interests; systems-level scholars treat the world economy as a system with properties of its own — hegemony, structural power, networks, and global cycles of capital — that powerfully shape preferences, constraints, and outcomes.
+
+This course is organized around those debates rather than around a list of issue areas. We open with the system-level arguments (Kindleberger, Krasner, Strange, and recent network approaches) and set them against open economy politics. We then apply both paradigms to trade, foreign investment, money and finance, and development. We end with geoeconomics: economic coercion, investment screening, fragmentation, and how the return of great power rivalries affects societal preferences as well as the functioning of the global economy. Most readings are journal articles, and there is no textbook.
+
+INTL-I 427 (undergraduate) and INTL-I 503 (graduate) meet together. Graduate students complete an additional reading in most sessions and a take-home synthetic review of evidence developed across the term.
+
+## Aims & outcomes
+
+By the end of this course you will be able to:
+
+- Explain the major theoretical approaches in IPE — open economy politics, hegemonic stability, structural power, and network and capital-cycle approaches — and identify what each treats as the main cause of international economic outcomes.
+- Derive the trade, investment, and monetary policy preferences of voters, firms, and sectors, and explain how domestic institutions translate those preferences into policy.
+- Analyze how the structure of the world economy — the dollar's role, global value chains, capital cycles, and financial networks — shapes the choices available to governments.
+- Evaluate the evidence behind competing causal claims in the readings, including the strengths and limits of the research designs the authors use.
+- Assess current developments — tariff policy, investment screening, sanctions, industrial policy, fragmentation — using the theories developed in the course.
+- Develop through practice core competencies of a liberal arts education, all of which are general-purpose skills that are highly transferable to a range of career outcomes. These core competencies are plentiful. My pedagogy focuses mainly on the development of the following:
+    - the ability to read, understand, critique, and synthesize complex texts;
+    - the ability to communicate these ideas clearly through written and oral forms of communication;
+    - the ability to sharpen understanding in community, learning from peers while also practicing skills of reasoned and civil debate; and
+    - the ability to be a productive member of a professional environment through understanding when and how to appropriately ask for assistance when needed, while also demonstrating a bias toward finding information independently and taking personal responsibility for your learning.
+- *Graduate students:* design an original research project in IPE, with a clear question, testable hypotheses, and a feasible empirical strategy.
+
+### IU General Education: Social & Historical Studies and World Culture
+
+This course is not designated as fulfilling an IU gen-ed requirement. Nonetheless, this course addresses the IU General Education Social and Historical Studies outcomes and the World Culture attribute outcome:
+
+- **S&H: Demonstrate knowledge of major concepts, theoretical perspectives, empirical patterns, or historical contexts within one or more social, cultural, or historical domains.** You will learn the field's main theoretical perspectives (open economy politics, hegemonic stability, structural power, network approaches) and the empirical patterns and historical episodes they explain, from the interwar gold standard and the 1970s oil shocks to the 2008 crisis and today's tariff and sanctions politics.
+- **S&H: Apply critical thinking to illustrate, interpret, or explain social, cultural, or historical perspectives or phenomena.** In the writing prompts and exam essays, you will use competing theories to explain specific outcomes, such as the backlash against globalization or the persistence of dollar dominance, and judge which explanation the evidence better supports.
+- **S&H: Identify and understand at least one method of inquiry used in social science or historical research.** The readings use cross-national statistical analysis, survey experiments, network analysis, and comparative historical case studies. For each, we ask what the design can and cannot show about how voters, firms, and states act.
+- **World Culture: Explain how world cultures, issues, or processes inform or are shaped by human behaviors, social structures, or material factors.** You will explain how global processes (trade integration, capital flows and crises, global value chains, economic coercion) shape and are shaped by individual attitudes, firm strategies, domestic institutions, and material factors such as factor endowments, energy resources, and the dollar's role in the world economy.
+
+## How this course works
+
+This is an **in-person, discussion-heavy course** with no laptops except for testing and no generative AI (details below). Each session opens with a question; the readings are the evidence we use to answer it. I lecture to frame the debate and introduce concepts, and the rest of the session is discussion, short exercises, and writing.
+
+::: {.info-box}
+### {{< fa book-open >}} Before class — read with the question in mind
+Every session in the [schedule](schedule.qmd) is listed with a guiding question. Read with that question in mind: identify each author's argument, the evidence they use, and how their answer differs from the other reading's. Print the readings, or bring handwritten notes on them; you will need them in class.
+:::
+
+::: {.info-box}
+### {{< fa pen-to-square >}} In class — short writing prompts
+About every other week you will write a short handwritten response to a prompt on the day's reading. These are graded credit/no-credit and cannot be made up, so they reward steady preparation rather than cramming.
+:::
+
+---
+
+## Measurement of progress
+
+The two sections share all in-class work. Graduate students add a synthetic review of evidence and do not complete the community participation requirement; the other components are reweighted to make room for it.
+
+| Component | INTL-I 427 | INTL-I 503 |
+|---|---|---|
+| Midterm exam (in class, Mar 3) | **20%** | **20%** |
+| Cumulative final exam (finals week) | **25%** | **20%** |
+| In-class essay (Mar 22) | **15%** | **10%** |
+| Student-led discussion (group grade + individual reflection) | **10%** | **10%** |
+| Writing prompts (six; lowest dropped) | **10%** | **5%** |
+| Participation & worksheets | **17%** | **10%** |
+| Community participation (three events) | **3%** | — |
+| Synthetic review of evidence (graduate only; milestones Feb 22 · Mar 10 · Apr 14 · Apr 28 · May 7) | — | **25%** |
+
+See the [assignments page](assignments.qmd) for full details on each component.
+
+### Grading scale
+
+| Grade | Range | | Grade | Range |
+|---|---|---|---|---|
+| A+ | ≥ 97% | | C+ | [77, 80) |
+| A | [93, 97) | | C | [73, 77) |
+| A− | [90, 93) | | C− | [70, 73) |
+| B+ | [87, 90) | | D+ | [67, 70) |
+| B | [83, 87) | | D | [63, 67) |
+| B− | [80, 83) | | D− | [60, 63) |
+| | | | F | < 60 |
+
+Out-of-class graduate milestones lose a half-letter grade (5%) for each day late unless you have been granted an extension in advance or have extenuating circumstances. In-class work cannot be submitted late; see the make-up policy below.
+
+### Grading philosophy
+
+Grades are necessary but imperfect assessments of achievement at a moment in time — not a judgment of your worth, character, or potential. I do not entertain requests to "round up" or for ad-hoc extra credit. At the end of the term, if you are within 0.5% of the next higher letter grade **and** have turned in all assignments on time, I will round up; if you have not been timely, I will not. If you email asking for a boost, I will not provide one. If you're concerned about your grade, come to office hours early — the period between the last class and final grade submission is not an appropriate time to discuss grades, except for a potential grading error.
+
+---
+
+## Course policies
+
+### Device policy: laptops for testing only
+
+This is a **device-free classroom, except for testing.** Outside of graded in-class writing, laptops, tablets, and phones are closed and put away for the whole class period, every session. Bring printed copies of the readings (or your handwritten notes on them), paper, and a pen.
+
+**Graded in-class writing** — the in-class essay, the midterm, and the final exam — is written on your laptop in **Respondus LockDown Browser** through Canvas. LockDown Browser blocks other applications and websites for the duration of the exercise, so the only things you may use are the ones the assignment allows on paper (for example, your printed readings and handwritten notes). On those days (marked in the schedule):
+
+- Bring a **fully charged laptop** with LockDown Browser installed and tested before the first graded exercise. Canvas has a short practice quiz for this.
+- Laptops come out when the exercise begins and go away when you submit.
+- If you do not have a laptop that runs LockDown Browser, tell me in the first week; IU has loaner options and we will arrange for you to borrow one.
+
+I hold this policy because the course depends on discussion, games, and negotiation, and all of these activities are more effective when everyone can provide their full attention to the course material. Using LockDown Browser for in-class writing allows students to more easily write (and me to more easily understand their writing) while also ensuring that all writing is your own work rather than produced with LLMs.
+
+- **Accommodations.** If you have an Accessible Educational Services (AES) accommodation that calls for a device, it takes precedence; send me your AES letter in the first week and we will discuss how to modify my device policy to accommodate your needs. Note that accommodations are not blank checks. If you abuse your accommodations by using a device for other purposes during class, I reserve the right to revoke the device accommodation.
+- **Other exceptions.** If any other activity calls for a device, I will say so in advance. The session on Wednesday, March 24 will be taught on Zoom; the link will be on Canvas.
+- **Enforcement.** If I see a device out outside a testing window, or anything other than LockDown Browser during one, I will ask you to put it away. If I have to ask a second time, you will be asked to leave for the rest of class and will receive no participation credit and no credit for any in-class work that day.
+- **Printing.** Readings are posted as PDFs on Canvas. If the cost of printing is a barrier, tell me early and we will find a solution.
+
+### Generative AI policy
+
+**Generative AI tools (ChatGPT, Claude, Gemini, Copilot, and similar) may not be used for any work in this course, except where an assignment explicitly permits a specific use.** That includes using them to summarize or "read" assigned readings for you. Practicing how to read complex texts for comprehension, critique, and synthesis is a core learning objective of the course.
+
+There is one exception, for graduate students:
+
+- **The graduate synthetic review of evidence** (take-home). You may use generative AI to help locate studies and data sources. You may not use it to summarize or evaluate studies, to fill in the evidence matrix, or to draft or rewrite any part of the text you submit. You are responsible for verifying every source an AI tool points you to; these tools invent citations and misstate findings with complete confidence, and an invented or misstated source in your work is your error. Each submission must end with a short AI-use note stating which tools you used and for what, or stating that you used none.
+
+The exams, in-class essay, writing prompts, and student-led discussions are AI-free. If you are ever unsure whether a particular use is permitted, ask first. Unpermitted or undisclosed use violates the IU Code of Student Rights, Responsibilities, and Conduct and will be handled under it.
+
+### Attendance and make-ups
+
+Attendance is expected at every session and is part of participation. In-class writing prompts cannot be made up; the lowest one is dropped to cover ordinary absences, illness, and bad days. If you will miss the midterm or the final exam, contact me **before** the exam; make-up exams are offered only for documented emergencies, university-excused absences, and approved religious observances.
+
+### Intellectual diversity
+
+IPE is a field full of disagreement — about who economic openness helps or hurts, what governments should do about it, and who holds power in the world economy. The course is designed for thoughtful, reasoned debate. Four rules help ensure differences of opinion are productive rather than destructive:
+
+1. Frame disagreements as debates rather than conflicts.
+2. Argue as if you are right, but listen as if you are wrong.
+3. Make the most respectful interpretation of the other person's perspective.
+4. Acknowledge where you agree with others and what you've learned from peers with whom you differ.
+
+### Accommodations for religious observances
+
+IU respects the right of all students to observe their religion. If you require accommodations for a religious observance, submit a request by the end of the second week (a separate request per absence). I will approve these provided they're filed within the first two weeks, and you'll have an opportunity to make up missed work.
+
+### Email & office hours
+
+Reserve email for clarifying questions or scheduling; office hours are for substantive questions and grade discussions. I try to respond within one business day. Office hours are also a chance for me to get to know you — which works to your advantage (I write much better recommendation letters for students I know). Arrive with specific questions.
+
+### Re-grading requests
+
+After graded material is returned, I maintain a **48-hour reflection period** before discussing grades. When I re-examine work with fresh eyes, I reserve the right to assign a grade lower than the original if appropriate.
+
+### Honor code
+
+As an IU student you are expected to adhere to the Code of Student Rights, Responsibilities, and Conduct. Submitting work with your name on it signifies it is yours unless otherwise cited. Suspected violations are handled per University policy and reported to the Dean of Students.
+
+---
+
+## Student resources
+
+::: {.info-box}
+### {{< fa heart >}} Counseling & Psychological Services (CAPS)
+24/7 crisis line: **812-855-5711** (option 1). Schedule a visit through the same number.
+:::
+
+::: {.info-box}
+### {{< fa universal-access >}} Accessible Educational Services (AES)
+Establish disability-related accommodations through AES as early as possible — services are confidential, take time to set up, and are not retroactive.
+:::
+
+::: {.info-box}
+### {{< fa shield-halved >}} Title IX & nondiscrimination
+IU prohibits sexual misconduct and discrimination. I am required to report disclosures of potential sexual misconduct to the campus Title IX Coordinator. Confidential support is available; learn more at [stopsexualviolence.iu.edu](https://stopsexualviolence.iu.edu).
+:::
+
+---
+
+## Course materials
+
+There is **no textbook.** All readings — journal articles, book chapters and excerpts, IMF notes, and a few short current pieces — are on [Canvas](https://canvas.iu.edu) (article titles on the schedule also link to the published versions), and the full reading list, with citations and page counts, is on the [schedule](schedule.qmd). Undergraduate reading stays at or under 50 pages per session; the graduate addition stays at or under 25 pages.

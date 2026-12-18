@@ -1,0 +1,119 @@
+---
+title: "Assignments & Assessment"
+subtitle: "What you'll do and how you'll be evaluated"
+toc: true
+---
+
+Grade weights, the grading scale, and the device, AI, and attendance policies are in the [syllabus](syllabus.qmd); every due date is on the [schedule](schedule.qmd). This page describes how to complete each assignment. Undergraduate work is done in class and without generative AI; the graduate synthetic review is the only take-home assignment.
+
+::: {.assignment-card}
+### {{< fa scroll >}} Midterm exam (20%)
+
+::: {.assignment-meta}
+**Date:** Wednesday, March 3, in class (75 minutes)<br>
+**Coverage:** January 13 through March 1<br>
+**Format:** Identifications, short answers, and problems, plus one analytic essay chosen from two prompts · closed book · written on your laptop in LockDown Browser
+:::
+
+We will review in the last part of class on Monday, March 1. Graded exams will come back with written comments, and we will debrief the exam together at the start of class on Wednesday, March 10.
+:::
+
+::: {.assignment-card}
+### {{< fa scroll >}} Cumulative final exam (427: 25% · 503: 20%)
+
+::: {.assignment-meta}
+**Date:** Finals week (May 3–7), at the time set by the IU final exam schedule<br>
+**Coverage:** The whole course<br>
+**Format:** Same structure as the midterm, with a cumulative synthesis essay · closed book · LockDown Browser
+:::
+
+The last day of class (April 28) will include a review session.
+:::
+
+::: {.assignment-card}
+### {{< fa file-pen >}} In-class essay (427: 15% · 503: 10%)
+
+::: {.assignment-meta}
+**Date:** Monday, March 22, in class (75 minutes) · proctored by my graduate assistant<br>
+**Question:** posted on Canvas by Wednesday, March 10, so that you can prepare from your notes<br>
+**Format:** written on your laptop in LockDown Browser; printed readings and handwritten notes allowed
+:::
+
+You will write an analytic essay on material from the first half of the semester, with a focus on the trade and investment units. We will debrief the essay at the start of class on Wednesday, March 31.
+
+- [Writing an Analytic Essay](files/Guide-Writing-an-Analytic-Essay.pdf) (PDF): how to build and support an argument, prepare for a known question, and write under time constraints
+- [The In-Class Essay in INTL-I 427/503](files/INTL-I427-503_In-Class-Essay.pdf) (PDF): the question, rules for the room, and the grading rubric
+:::
+
+::: {.assignment-card}
+### {{< fa pen-to-square >}} Writing prompts (427: 10% · 503: 5%)
+
+::: {.assignment-meta}
+**When:** Wed, Jan 27 · Wed, Feb 3 · Mon, Feb 22 · Wed, Feb 24 · Mon, Apr 19 · Mon, Apr 26<br>
+**Format:** About 10 minutes at the end of class, handwritten; you may use your printed readings and handwritten notes<br>
+**Grading:** √+ / √ / √– / no credit · lowest of six dropped · cannot be made up
+:::
+
+Each prompt asks you to do one analytic move with the day's reading: apply an argument to a short scenario or current event, compare two readings on a dimension the prompt names, or take and defend a position on the session's question. Write in clear prose, not bullet points.
+
+- **√+** — engages the argument accurately and goes beyond summary to a supported claim of your own.
+- **√** — shows clear evidence of having done the reading and answers the question asked.
+- **√–** — submitted, but thin, off-topic, or showing little engagement with the reading (half credit).
+:::
+
+::: {.assignment-card}
+### {{< fa people-group >}} Student-led discussion (10%)
+
+::: {.assignment-meta}
+**Groups:** five undergraduate groups of no more than four students, plus one graduate group; groups form and choose sessions by Wednesday, January 27<br>
+**Sessions:** Mon, Feb 15 (graduate group) · Wed, Feb 17 · Mon, Apr 5 · Wed, Apr 7 · Mon, Apr 12 · Wed, Apr 21<br>
+**Due:** one-page discussion plan (group) by 5:00 p.m. the day before your session · individual reflection within 48 hours after it<br>
+**Grading:** group grade 7% + individual reflection 3%
+:::
+
+Once during the semester, your group will lead the class discussion of a session's readings. Your job will not be to present the reading but to help the class work out what the authors argue, whether the evidence supports it, and what follows for the session's question. We will practice assessing evidence together on Wednesday, February 10, before the first group leads.
+
+- [Leading a Discussion of Scholarly Work](files/Guide-Leading-a-Discussion.pdf) (PDF): how to prepare, write good questions, open, manage the discussion, and close; the one-page plan; the reflection; the assessment criteria
+- [Student-Led Discussions in INTL-I 427/503](files/INTL-I427-503_Student-Led-Discussions.pdf) (PDF): groups and dates, how the session will run, what to submit, and the grading breakdown
+:::
+
+::: {.assignment-card}
+### {{< fa comments >}} Participation & worksheets (427: 17% · 503: 10%)
+
+Participation is evaluated across the term on:
+
+- Attending every session, on time and prepared, with the readings in hand
+- Contributing comments and questions that engage the readings and your classmates
+- Engaging with your classmates' student-led discussions
+- Completing the in-class worksheets and small-group exercises, and following the device policy
+:::
+
+::: {.assignment-card}
+### {{< fa calendar-check >}} Community participation (INTL-I 427 only, 3%)
+
+Attend **three University-sanctioned academic events** (in person or virtual) over the semester, or equivalent events at other universities, think tanks, or organizations. Each event counts for 1% of your final grade. Call-out meetings, networking events, and other social activities do not count; there must be an intellectual component to the event.
+
+::: {.assignment-meta}
+**Deadline:** Submit an event attendance form (Canvas) within **one week** of each event<br>
+**Note:** If you face barriers to attending extracurricular events (for example, as a student athlete, a non-traditional student with substantial family obligations, or a student working substantial hours), let me know early so that we can find an alternative way for you to fulfill this requirement.
+:::
+:::
+
+::: {.assignment-card}
+### {{< fa flask >}} Synthetic review of evidence (INTL-I 503 only, 25%)
+
+A take-home synthetic review of the evidence on a question in international political economy of your choosing, developed in stages across the term. It asks what a body of research has established, why studies disagree, and how confident we should be.
+
+| Milestone | Due | Weight |
+|---|---|---|
+| Question and search strategy (1 page) | Mon, Feb 22, 5:00 p.m. (Canvas) | 2% |
+| Evidence matrix (10–15 studies) | Wed, Mar 10, 5:00 p.m. (Canvas) | 4% |
+| Full draft (8–10 pages) | Wed, Apr 14, 5:00 p.m. (Canvas) | 4% |
+| Presentation (10 minutes + questions) | Wed, Apr 28, in class | 3% |
+| Final manuscript (10–12 pages) | Fri, May 7, 5:00 p.m. (Canvas) | 12% |
+
+- [Writing a Synthetic Review of Evidence](files/Guide-Writing-a-Synthetic-Review.pdf) (PDF): choosing a question, searching, building the evidence matrix, synthesizing, and writing
+- [The Synthetic Review in INTL-I 503](files/INTL-I503_Synthetic-Review.pdf) (PDF): example questions, milestones, generative AI rules, and how the review fits the course
+
+**Generative AI.** You may use AI tools to help locate studies and data sources. You may not use them to summarize or evaluate studies, to fill in the evidence matrix, or to draft or rewrite any part of the text you submit. Verify every source against the original. End each submission with a short AI-use note stating which tools you used and for what, or that you used none.
+:::

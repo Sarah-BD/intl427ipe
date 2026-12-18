@@ -1,0 +1,18 @@
+---
+title: "Resources"
+toc: false
+---
+
+## Following the world economy
+
+- [Peterson Institute for International Economics](https://www.piie.com/), including Chad Bown's trade war timeline
+- [IMF](https://www.imf.org/): *World Economic Outlook*, *Global Financial Stability Report*, and staff discussion notes
+- [Bank for International Settlements](https://www.bis.org/): data and research on global finance and the dollar
+- [Global Trade Alert](https://www.globaltradealert.org/): tracking state interventions in trade and investment
+- [Trade Talks](https://tradetalkspodcast.com/): a podcast on the economics and politics of trade
+
+## Research and writing help
+
+- [IU Libraries](https://libraries.indiana.edu/): full-text access to every journal on the reading list
+- [Zotero](https://www.zotero.org/): free citation management (graduate students: set it up before the February 22 milestone)
+- [Writing Tutorial Services](https://wts.indiana.edu/) at Wells Library: free consultations at any stage of drafting

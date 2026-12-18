@@ -1,0 +1,67 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - syllabus.qmd
+    - schedule.qmd
+    - assignments.qmd
+    - guides/reading-scholarly-work.qmd
+    - guides/resources.qmd
+    # content/ and slides/ pages are added here as they are built
+    # teaching-notes/, _archive/, _edit/, and _print/ are intentionally never rendered
+  resources:
+    - files/
+
+website:
+  title: "INTL-I 427/503: International Political Economy"
+  description: "Sarah Bauerle Danzman | Indiana University | Spring 2027"
+  site-url: "https://www.sarahbauerledanzman.com/intl427ipe/"
+  page-navigation: true
+  back-to-top-navigation: true
+  navbar:
+    background: primary
+    pinned: true
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Syllabus"
+        href: syllabus.qmd
+      - text: "Schedule"
+        href: schedule.qmd
+      - text: "Assignments"
+        href: assignments.qmd
+      - text: "Guides"
+        menu:
+          - text: "How to Read Scholarly Work"
+            href: guides/reading-scholarly-work.qmd
+          - text: "Leading a Discussion (PDF)"
+            href: files/Guide-Leading-a-Discussion.pdf
+          - text: "Writing an Analytic Essay (PDF)"
+            href: files/Guide-Writing-an-Analytic-Essay.pdf
+          - text: "Writing a Synthetic Review (PDF)"
+            href: files/Guide-Writing-a-Synthetic-Review.pdf
+          - text: "Resources"
+            href: guides/resources.qmd
+    tools:
+      - icon: envelope
+        href: mailto:sbauerle@iu.edu
+        text: Email
+  page-footer:
+    left: "INTL-I 427/503 · Spring 2027 · Prof. Sarah Bauerle Danzman"
+    center: "Content licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)"
+    right: "Hamilton Lugar School of Global and International Studies · Indiana University"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - theme.scss
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    link-external-newwindow: true
+    smooth-scroll: true
+
+execute:
+  freeze: auto

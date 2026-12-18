@@ -1,0 +1,54 @@
+---
+pagetitle: "INTL-I 427/503: International Political Economy"
+toc: false
+---
+
+::: {.hero-banner}
+# International Political Economy
+
+::: {.subtitle}
+How does the global economy work and who wins and loses from it?
+:::
+
+::: {.course-details}
+INTL-I 427/503 • Spring 2027<br>
+Indiana University • Hamilton Lugar School<br>
+January 11 – April 28, 2027
+:::
+:::
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+## Instructor
+
+**Professor Sarah Bauerle Danzman** (Prof. BD)<br>
+{{< fa envelope >}} <sbauerle@iu.edu><br>
+{{< fa location-dot >}} Office: GISB 1013<br>
+{{< fa clock >}} Office hours: M/W 8–9:30 am and 2:15–3:15 pm; Tuesdays 2–3:15 pm; and by appointment
+
+:::
+
+::: {.g-col-12 .g-col-md-6}
+## Course Details
+
+**When:** Monday & Wednesday, 12:45–2:00 pm<br>
+**Where:** Ernie Pyle 256<br>
+**Term:** January 11 – April 28, 2027; final exam during finals week (May 3–7)<br>
+**Canvas:** licensed readings, announcements, and grades
+
+:::
+
+:::
+
+---
+
+## About This Course
+
+Why do governments choose the trade, investment, monetary, and financial policies they do? Who wins and who loses? And how much do those choices depend on the structure of the world economy itself? This course approaches these questions using two distinct analytic and theoretical lenses, the system-level arguments of Kindleberger, Krasner, and Susan Strange and the domestic-interests approach of open economy politics, through trade, investment, money and finance, development, and geoeconomics.
+
+---
+
+## Acknowledgments
+
+The website design is inspired by [Andrew Heiss](https://www.andrewheiss.com/)'s course websites.
