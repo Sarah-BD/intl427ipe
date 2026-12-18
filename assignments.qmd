@@ -49,7 +49,7 @@ You will write an analytic essay on material from the first half of the semester
 ### {{< fa pen-to-square >}} Writing prompts (427: 10% · 503: 5%)
 
 ::: {.assignment-meta}
-**When:** Wed, Jan 27 · Wed, Feb 3 · Mon, Feb 22 · Wed, Feb 24 · Mon, Apr 19 · Mon, Apr 26<br>
+**When:** Wed, Jan 27 · Wed, Feb 3 · Mon, Feb 22 · Mon, Mar 29 · Mon, Apr 19 · Mon, Apr 26<br>
 **Format:** About 10 minutes at the end of class, handwritten; you may use your printed readings and handwritten notes<br>
 **Grading:** √+ / √ / √– / no credit · lowest of six dropped · cannot be made up
 :::
@@ -107,10 +107,10 @@ A take-home synthetic review of the evidence on a question in international poli
 | Milestone | Due | Weight |
 |---|---|---|
 | Question and search strategy (1 page) | Mon, Feb 22, 5:00 p.m. (Canvas) | 2% |
-| Evidence matrix (10–15 studies) | Wed, Mar 10, 5:00 p.m. (Canvas) | 4% |
+| Evidence matrix (10–15 studies) | Fri, Mar 12, 5:00 p.m. (Canvas) | 4% |
 | Full draft (8–10 pages) | Wed, Apr 14, 5:00 p.m. (Canvas) | 4% |
 | Presentation (10 minutes + questions) | Wed, Apr 28, in class | 3% |
-| Final manuscript (10–12 pages) | Fri, May 7, 5:00 p.m. (Canvas) | 12% |
+| Final manuscript (10–12 pages) | Wed, May 5, 5:00 p.m. (Canvas) | 12% |
 
 - [Writing a Synthetic Review of Evidence](files/Guide-Writing-a-Synthetic-Review.pdf) (PDF): choosing a question, searching, building the evidence matrix, synthesizing, and writing
 - [The Synthetic Review in INTL-I 503](files/INTL-I503_Synthetic-Review.pdf) (PDF): example questions, milestones, generative AI rules, and how the review fits the course

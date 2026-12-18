@@ -72,7 +72,7 @@ The two sections share all in-class work. Graduate students add a synthetic revi
 | Writing prompts (six; lowest dropped) | **10%** | **5%** |
 | Participation & worksheets | **17%** | **10%** |
 | Community participation (three events) | **3%** | — |
-| Synthetic review of evidence (graduate only; milestones Feb 22 · Mar 10 · Apr 14 · Apr 28 · May 7) | — | **25%** |
+| Synthetic review of evidence (graduate only; milestones Feb 22 · Mar 12 · Apr 14 · Apr 28 · May 5) | — | **25%** |
 
 See the [assignments page](assignments.qmd) for full details on each component.
 

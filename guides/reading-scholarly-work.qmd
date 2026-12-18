@@ -56,6 +56,23 @@ Close the article. Then ask:
 
 Pass 3 is where the reading becomes your tool for analytic discovery rather than just a random thing you've happened to read. Students who spend the time to interrogate the article before class can contribute more meaningfully to discussion (even if the contribution is asking a very incisive question rather than confidently asserting a claim). Such students can also write more fluently about the readings in the writing prompts, the in-class essay, and the exams.
 
+## Assessing evidence: six questions
+
+Much of what we read makes an empirical claim: something caused something else, for some people, in some places and periods. Pass 3 is where you test that claim. Use these six questions on every empirical reading. You do not need a verdict on each one; you need to know where the evidence is strongest and where it is most open to challenge.
+
+| Question | What to ask |
+|---|---|
+| **1. The claim** | What causes what, and for whom? |
+| **2. The comparison** | What is being compared with what? Is that the right counterfactual? |
+| **3. Alternative explanations** | What else could produce this pattern, and did the authors rule it out? |
+| **4. Measurement** | Do the indicators actually capture the concepts? |
+| **5. Scope** | Which cases or periods does the finding travel to, and which not? |
+| **6. Verdict** | How much should this change what we believe, and what study would settle it? |
+
+The comparison is where most empirical arguments succeed or fail. A survey experiment compares groups that were randomly assigned to different treatments. A cross-national regression compares countries that differ in many ways at once. A case study compares what happened with what the author believes would have happened otherwise. In each case, ask whether the comparison isolates the cause the author cares about, or whether something else (question 3) could produce the same pattern.
+
+The [six evidence questions worksheet](../files/Worksheet-Six-Evidence-Questions.pdf) (PDF) walks through the questions for any reading.
+
 ## Know what kind of material you are reading, and adjust accordingly
 
 "Scholarly article" covers several very different genres. The four questions generalize across scholarly articles, but *where you find the answers* changes depending on genre. Figure out the genre in Pass 1 and you will stop looking for things in the wrong places.
@@ -88,7 +105,7 @@ Use this for every reading. It might only be half a page, handwritten or typed. 
 >
 > **Claim:** their answer, in *your* words — one or two sentences, no quoting
 >
-> **Mechanism or evidence:** *why* is the claim supposed to hold? What is doing the work?
+> **Mechanism or evidence:** *why* is the claim supposed to hold? What is doing the work? For an empirical piece, note your answers to the six evidence questions.
 >
 > **Key concepts:** the two or three terms you would need to use this reading in an argument
 >
@@ -138,7 +155,8 @@ You have read well enough when you can, without looking at the page:
 
 Every session in the [schedule](../schedule.qmd) opens with a question, and each reading is assigned because it offers an answer to that question, or evidence about it. Read each piece asking what answer it gives to the session's question. The readings come in three kinds, and they do different jobs:
 
-- **Scholarship** (journal articles, book chapters, a textbook chapter, and a few academic working papers) gives you the theories and concepts we use all semester: cooperation problems, hegemony, regimes, structural power. Most are **theory/conceptual** or **hypothesis-testing empirical** pieces. Your notes should end up mostly in the "claim," "mechanism or evidence," and "key concepts" lines of the template.
-- **Policy essays** (from *Foreign Affairs* and *Foreign Policy*) and reports from international organizations such as the IMF and the BIS are closest to the **policy reports** in the table above. They are written by experts and officials for a policy audience, and they are written to persuade. Always ask who wrote it, for whom, and what it wants you to believe; the recommendation and the interest behind it belong in your notes.
-- **Podcasts** tell the story of a case. Listen for the facts of what happened and for the claim the episode makes about why it happened, and then ask whether that claim fits the scholarly readings for the session.
+- **Scholarship** (journal articles and book chapters) gives you the theories and concepts we use all semester: hegemony, structural power, open economy politics, trade preferences, the trilemma. Most pieces are **theory/conceptual** or **hypothesis-testing empirical**. Your notes should end up mostly in the "claim," "mechanism or evidence," and "key concepts" lines of the template, and every empirical piece gets the six evidence questions.
+- **Policy essays and institutional reports** (*Foreign Affairs*, IMF staff discussion notes, the BIS *Annual Economic Report*, Brookings) are closest to the **policy reports** in the table above. They are written by experts and officials for a policy audience, and they are written to persuade. Always ask who wrote it, for whom, and what it wants you to believe; the recommendation and the interest behind it belong in your notes.
+- **Primary documents and current pieces** (the 1973 oil embargo documents, a current reading on U.S. tariff authority) are the raw material that the scholarship tries to explain. Read them for what happened and who wanted what, and then ask which of the session's arguments fits them best.
 
+We will practice the six evidence questions together in the evidence workshop on February 10. Discussion groups use them to assess the evidence when they open a session, and graduate students use them to code each study in the synthetic review's evidence matrix.
